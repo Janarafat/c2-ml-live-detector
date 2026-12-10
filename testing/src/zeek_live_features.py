@@ -12,7 +12,7 @@ from pathlib import Path
 from typing import Optional
 
 import pandas as pd
- ---------------------------------------------------------------------------
+# ---------------------------------------------------------------------------
 
 def read_zeek_log(path: str | Path) -> pd.DataFrame:
     """Parse a Zeek TSV log into a DataFrame.  Handles #separator and #fields."""
