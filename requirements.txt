@@ -1,0 +1,22 @@
+# Core ML stack
+pandas==2.2.3
+numpy==1.26.4
+scikit-learn==1.6.1
+joblib==1.4.2
+
+# Visualisation
+matplotlib==3.9.4
+seaborn==0.13.2
+
+# HTTP
+requests==2.32.3
+
+# Spreadsheet support (optional notebook exports)
+openpyxl==3.1.5
+
+# Dashboard
+streamlit==1.35.0
+
+# TLS certificate generation for traffic simulator
+# Used only by traffic_simulator.py server --tls ; optional at runtime.
+cryptography==42.0.8

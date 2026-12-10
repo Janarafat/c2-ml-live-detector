@@ -1,0 +1,83 @@
+{
+  "rows": 468575,
+  "train_rows": 374860,
+  "test_rows": 93715,
+  "label_counts": {
+    "0": 258684,
+    "1": 209891
+  },
+  "cv_f1_mean": 0.997156,
+  "cv_f1_std": 0.000137,
+  "calibrated": true,
+  "confusion_matrix": [
+    [
+      51613,
+      124
+    ],
+    [
+      110,
+      41868
+    ]
+  ],
+  "classification_report": {
+    "0": {
+      "precision": 0.9978732865456373,
+      "recall": 0.997603262655353,
+      "f1-score": 0.9977382563309491,
+      "support": 51737.0
+    },
+    "1": {
+      "precision": 0.9970470565822062,
+      "recall": 0.9973795797798847,
+      "f1-score": 0.9972132904608789,
+      "support": 41978.0
+    },
+    "accuracy": 0.9975030678119832,
+    "macro avg": {
+      "precision": 0.9974601715639217,
+      "recall": 0.9974914212176189,
+      "f1-score": 0.9974757733959141,
+      "support": 93715.0
+    },
+    "weighted avg": {
+      "precision": 0.997503191241738,
+      "recall": 0.9975030678119832,
+      "f1-score": 0.9975031070240741,
+      "support": 93715.0
+    }
+  },
+  "features": [
+    "Src Port",
+    "Dst Port",
+    "Flow Duration",
+    "Tot Fwd Pkts",
+    "Tot Bwd Pkts",
+    "TotLen Fwd Pkts",
+    "TotLen Bwd Pkts",
+    "Fwd Pkt Len Max",
+    "Fwd Pkt Len Min",
+    "Fwd Pkt Len Mean",
+    "Bwd Pkt Len Max",
+    "Bwd Pkt Len Min",
+    "Bwd Pkt Len Mean",
+    "Flow Byts/s",
+    "Flow Pkts/s",
+    "Fwd Pkts/s",
+    "Bwd Pkts/s",
+    "Pkt Len Min",
+    "Pkt Len Max",
+    "Pkt Len Mean",
+    "FIN Flag Cnt",
+    "SYN Flag Cnt",
+    "RST Flag Cnt",
+    "ACK Flag Cnt",
+    "Down/Up Ratio",
+    "Pkt Size Avg",
+    "Fwd Seg Size Avg",
+    "Bwd Seg Size Avg",
+    "Subflow Fwd Pkts",
+    "Subflow Fwd Byts",
+    "Subflow Bwd Pkts",
+    "Subflow Bwd Byts"
+  ]
+}
